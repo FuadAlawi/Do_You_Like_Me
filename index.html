@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Do You Like Me 😊</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <h1>Do You Like Me <span aria-hidden="true">😊</span></h1>
+    </header>
+
+    <section class="card vote" aria-labelledby="voteTitle">
+      <h2 id="voteTitle">Like or Dislike</h2>
+      <div class="actions">
+        <button id="likeBtn" class="btn btn-like">
+          <span class="icon">👍</span>
+          <span>Like</span>
+          <span id="likeCount" class="badge">0</span>
+        </button>
+
+        <button id="dislikeBtn" class="btn btn-dislike">
+          <span class="icon">👎</span>
+          <span>Dislike</span>
+          <span id="dislikeCount" class="badge">0</span>
+        </button>
+      </div>
+      <p id="voteStatus" class="muted"></p>
+    </section>
+
+    <section class="card comments" aria-labelledby="commentsTitle">
+      <h2 id="commentsTitle">Comments</h2>
+      <ul id="commentsList" class="thread"></ul>
+      <div class="composer">
+        <textarea id="commentInput" placeholder="Write something…"></textarea>
+        <div class="composer-actions">
+          <button id="submitComment" class="btn btn-primary">Submit</button>
+          <button id="clearComments" class="btn btn-ghost">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="utilities">
+      <button id="resetBtn" class="btn btn-danger">Reset</button>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
